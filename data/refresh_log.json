@@ -1,10 +1,10 @@
 {
-  "run_started": "2026-12-09T20:32:27Z",
+  "run_started": "2026-12-10T22:21:05Z",
   "info": [
     "UFLPA Entity List: OK (210 rows)",
     "FCC Covered List: OK (11 rows)",
     "NDAA Sec. 889 / FAR-DFARS Covered Telecom: OK (5 rows)",
-    "EU Sanctioned Entities: OK (1799 rows)",
+    "EU Sanctioned Entities: OK (1850 rows)",
     "OFAC SDN List: OK (10135 rows)",
     "OFAC Sectoral Sanctions (SSI) List: OK (286 rows)",
     "OFAC Non-SDN Menu-Based Sanctions List: OK (16 rows)",
@@ -20,6 +20,6 @@
     "DoW 1260H: found newer notice 2026-22840 but could not confidently parse its entity list - leaving prior baseline of 186 entities unchanged. Please check https://www.federalregister.gov/documents/2026/11/10/2026-22840/notice-of-removal-of-designated-chinese-military-company manually."
   ],
   "errors": [],
-  "run_finished": "2026-12-09T20:33:02Z",
-  "total_rows": 15630
+  "run_finished": "2026-12-10T22:21:27Z",
+  "total_rows": 15681
 }
